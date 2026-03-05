@@ -7,6 +7,7 @@ public class Factorial {
         System.out.print("Ingrese un numero: ");
         int numero = sc.nextInt();
 
+        // Factorial
         long factorial = 1;
 
         for (int i = 1; i <= numero; i++) {
@@ -14,5 +15,17 @@ public class Factorial {
         }
 
         System.out.println("El factorial de " + numero + " es: " + factorial);
+
+        // Fibonacci
+        int a = 0, b = 1;
+
+        System.out.println("Serie Fibonacci hasta " + numero + " terminos:");
+
+        for (int i = 1; i <= numero; i++) {
+            System.out.print(a + " ");
+            int siguiente = a + b;
+            a = b;
+            b = siguiente;
+        }
     }
 }
